@@ -26,12 +26,13 @@ Connect it to an [NDE-compatible integration layer](https://docs.erfgoedzoeker.n
 
 ## Installation
 
-Clone the repository and install dependencies:
+Clone the repository, install dependencies and build the shared workspace packages:
 
 ```bash
 git clone https://github.com/Simon-Dirks/erfgoedzoeker.git
 cd erfgoedzoeker
-npm install
+pnpm install
+pnpm run build:packages
 ```
 
 ## Configuration
@@ -55,7 +56,7 @@ Alternatively, use the Configurator app (`pnpm run configurator:dev`) to edit al
 Start the development server:
 
 ```bash
-npm start
+pnpm run start
 ```
 
 Navigate to `http://localhost:4200/` to see the application in action.
