@@ -11,7 +11,13 @@ Erfgoedzoeker is a reusable, flexible heritage data browser (Angular SPA). The p
 
 Erfgoedzoeker is pre-1.0 and under active development. Do not overinvest in backward compatibility unless asked.
 
-Erfgoedzoeker as a presentation layer consumes an "integration layer", which is the term NDE uses for the API this app talks to. The integration layer is currently protocol-agnostic and may end up being GraphQL, REST, or something else. Do not assume or hardcode GraphQL-specific behavior outside `src/app/api/graphql/`, which is today's implementation, not the contract.
+Erfgoedzoeker as a presentation layer consumes an "integration layer", which is the term NDE uses for the API this app talks to. The app is meant to stay protocol-agnostic: `ApiService` (`src/app/api/api.service.ts`) is the contract, and concrete implementations exist for GraphQL, REST and mock data. Do not assume or hardcode GraphQL-specific behavior outside `src/app/api/graphql/` and the GraphQL service/normalizer in `src/app/api/`.
+
+### Integration layer status
+
+- **GraphQL is the currently the only working implementation, and it is project-specific.** It targets the schema of [Linked Open Limburg](https://linkedopenlimburg.nl/) (also known as LOL, code at [codeberg.org/limburg/lol](https://codeberg.org/limburg/lol)), public endpoint at `https://search.linkedopenlimburg.nl/graphql`. It is LOL's own schema, not yet an NDE standard, though it might become the standard in the future.
+- **REST is not usable yet.** NDE is developing a [REST specification](https://docs.nde.nl/integration-layer-api/rest/). A reference implementation is expected in Q1 2027. `rest-api.service.ts` targets an older prototype API (`heritage-objects`, `terms`, ... plus mock data enrichment), not that specification. There is no hosted endpoint for it yet.
+- **This repo is the Boerenbont demo.** The default config shows only LOL's Boerenbont curated collection: every view sets `forcedFilters` on `collection`. [limburgcollectie.nl](https://limburgcollectie.nl) (all of LOL) is a separate instance of the same app on the same endpoint, differing only in that config.
 
 ## Monorepo Structure
 
