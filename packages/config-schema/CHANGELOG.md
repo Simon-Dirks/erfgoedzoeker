@@ -1,5 +1,12 @@
 # Changelog
 
+## [0.7.0](https://github.com/Simon-Dirks/erfgoedzoeker/compare/config-schema-v0.6.0...config-schema-v0.7.0) (2026-12-15)
+
+
+### Features
+
+* update config schema examples ([b0670dd](https://github.com/Simon-Dirks/erfgoedzoeker/commit/b0670dda7ce049e81e87927bd1140e781fc8f35b))
+
 ## [0.6.0](https://github.com/Simon-Dirks/erfgoedzoeker/compare/config-schema-v0.5.0...config-schema-v0.6.0) (2026-11-11)
 
 
