@@ -6,6 +6,8 @@ It is designed as a standard solution for **targeted search** and **browsing and
 
 As a developer, Erfgoedzoeker lets you control what, how, and when data is shown to end users through a **JSON configuration file** (see [Configuration System](/guide/configuration-system)).
 
+The [live demo](https://erfgoedzoeker.nl) shows the Boerenbont collection of [Linked Open Limburg](https://linkedopenlimburg.nl/).
+
 <a href="https://erfgoedzoeker.nl" target="_blank">![Erfgoedzoeker Homepage](../erfgoedzoeker.png)</a>
 
 ## Key Features
@@ -36,7 +38,7 @@ Erfgoedzoeker is built with [Angular](https://angular.dev/) following the [Angul
 
 Erfgoedzoeker follows the [NDE vision](https://zenodo.org/records/17541400) of **explicit separation between integration and presentation layers**:
 
-- The **integration layer** retrieves datasets registered in the [**NDE Dataset Register**](https://datasetregister.netwerkdigitaalerfgoed.nl/) and provides a standardized API. NDE's integration layer specification is still in development, so both GraphQL and REST implementations are supported. See [Getting Started](/guide/getting-started) for available implementations and how to configure them.
+- The **integration layer** retrieves datasets registered in the [**NDE Dataset Register**](https://datasetregister.netwerkdigitaalerfgoed.nl/) and provides a standardized API. See [Getting Started](/guide/getting-started).
 - The **presentation layer** (this project, Erfgoedzoeker) consumes the API and allows configuration of how data is displayed.
 
 ```mermaid

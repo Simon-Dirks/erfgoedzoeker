@@ -18,11 +18,8 @@ Connect it to an [NDE-compatible integration layer](https://docs.erfgoedzoeker.n
 
 ## Prerequisites
 
-> [!IMPORTANT]
-> Erfgoedzoeker requires an **integration layer** endpoint to function. NDE's specification is still in development, so both GraphQL and REST are supported. See [Getting Started](https://docs.erfgoedzoeker.nl/guide/getting-started.html) for available implementations.
-
 - [Node.js](https://nodejs.org/) v20.19.0 (or newer) and [pnpm](https://pnpm.io/)
-- An integration layer endpoint (see above)
+- An integration layer endpoint (see [Getting Started](https://docs.erfgoedzoeker.nl/guide/getting-started.html) for available implementations, uses [Linked Open Limburg](https://linkedopenlimburg.nl/) by default)
 
 ## Installation
 
@@ -44,7 +41,7 @@ Erfgoedzoeker is configured through `apps/erfgoedzoeker/public/config/erfgoedzoe
   "$schema": "./erfgoedzoeker.config.schema.json",
   "api": {
     "type": "graphql",
-    "baseUrl": "http://localhost:4000/graphql"
+    "baseUrl": "https://search.linkedopenlimburg.nl/graphql"
   }
 }
 ```

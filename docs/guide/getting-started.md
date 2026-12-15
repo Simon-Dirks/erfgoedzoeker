@@ -5,13 +5,10 @@ This guide will help you get Erfgoedzoeker up and running on your local machine.
 ## Prerequisites
 
 ::: info Integration Layer Dependency
-Erfgoedzoeker requires an **integration layer** endpoint to query. NDE's integration layer specification is still in development, so both GraphQL and REST protocols are supported. You select the protocol via `api.type` in the config file.
+Erfgoedzoeker gets its data from an **integration layer** endpoint. NDE is working on a [REST specification](https://docs.nde.nl/integration-layer-api/rest/) for these, with a reference implementation expected in Q1 2027. Until then, the GraphQL API of [Linked Open Limburg](https://linkedopenlimburg.nl/) (LOL) serves as an example integration layer. It comes preconfigured (`https://search.linkedopenlimburg.nl/graphql`), so you can start right away.
 
-Available integration layer implementations:
-
-- **GraphQL** _(in development)_: [LOL (Linked Open Limburg)](https://codeberg.org/limburg/lol) provides a Docker Compose setup that spins up a local GraphQL endpoint at `http://localhost:4000/graphql`.
-- **REST**: A hosted demo is available at `https://datalaag.erfgoedzoeker.nl/v1` (see [this repo](https://github.com/netwerk-digitaal-erfgoed/prototypes-data-layers) for self-hosting).
-  :::
+To run LOL locally instead, see [Running the search API](https://linkedopenlimburg.nl/search/running).
+:::
 
 - [Node.js](https://nodejs.org/) v20.19.0 (or newer) and [pnpm](https://pnpm.io/)
 - An integration layer endpoint (see above)
