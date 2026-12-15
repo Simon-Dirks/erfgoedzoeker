@@ -130,7 +130,12 @@
         "options": {
           "pageSize": 10,
           "showPagination": true,
-          "showResultsCount": true
+          "showResultsCount": true,
+          "forcedFilters": {
+            "collection": [
+              "https://linkedopenlimburg.nl/collections/boerenbont"
+            ]
+          }
         },
         "presentationConfig": {
           "showArrowIndicator": true,
@@ -178,7 +183,12 @@
         "options": {
           "pageSize": 20,
           "showPagination": true,
-          "showResultsCount": true
+          "showResultsCount": true,
+          "forcedFilters": {
+            "collection": [
+              "https://linkedopenlimburg.nl/collections/boerenbont"
+            ]
+          }
         },
         "presentationConfig": {
           "showArrowIndicator": true,
@@ -209,7 +219,10 @@
           "showResultsCount": true,
           "showSort": false,
           "forcedFilters": {
-            "hasCoordinates": ["true"]
+            "hasCoordinates": ["true"],
+            "collection": [
+              "https://linkedopenlimburg.nl/collections/boerenbont"
+            ]
           }
         },
         "presentationConfig": {
@@ -260,7 +273,10 @@
           "showResultsCount": true,
           "defaultSort": "dateCreated:asc",
           "forcedFilters": {
-            "hasDateCreated": ["true"]
+            "hasDateCreated": ["true"],
+            "collection": [
+              "https://linkedopenlimburg.nl/collections/boerenbont"
+            ]
           }
         },
         "presentationConfig": {
