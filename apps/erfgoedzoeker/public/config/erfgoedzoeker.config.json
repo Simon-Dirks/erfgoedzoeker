@@ -2,7 +2,7 @@
   "$schema": "./erfgoedzoeker.config.schema.json",
   "api": {
     "type": "graphql",
-    "baseUrl": "https://data.erfgoedzoeker.nl/graphql"
+    "baseUrl": "https://search.linkedopenlimburg.nl/graphql"
   },
   "filters": [
     {
