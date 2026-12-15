@@ -12,8 +12,8 @@ export const ApiConfigSchema = z
       .meta({
         title: 'Integration layer URL',
         examples: [
+          'https://search.linkedopenlimburg.nl/graphql',
           'http://localhost:4000/graphql',
-          'https://datalaag.erfgoedzoeker.nl/v1',
         ],
         description:
           'Required when type is "graphql" or "rest". Not used when type is "mock".',
